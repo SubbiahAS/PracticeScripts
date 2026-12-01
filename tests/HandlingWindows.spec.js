@@ -15,7 +15,7 @@ test('Handle Pages/Windows', async() => {
     await expect(page1).toHaveTitle("OrangeHRM")
 
     await page2.goto("https://www.orangehrm.com/")
-    await expect(page2).toHaveTitle("Human Resources Management Software | HRMS | OrangeHRM")
+    await expect(page2).toHaveTitle("OrangeHRM: All in One HR Software for Businesses | OrangeHRM")
 })
 
 test('Handle Multiple Pages/Windows', async() => {
@@ -32,7 +32,7 @@ test('Handle Multiple Pages/Windows', async() => {
     await page1.locator("//a[normalize-space()='OrangeHRM, Inc']").click()
 
     let newPage = await pagePromise
-    await expect(newPage).toHaveTitle("Human Resources Management Software | HRMS | OrangeHRM")
+    await expect(newPage).toHaveTitle("OrangeHRM: All in One HR Software for Businesses | OrangeHRM")
 
     await page1.waitForTimeout(2000)
     await newPage.waitForTimeout(2000)
